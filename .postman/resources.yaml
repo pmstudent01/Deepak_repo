@@ -1,0 +1,26 @@
+workspace:
+  id: 4c8c6b06-0986-43fb-a0ea-dca3fa5a68b2
+
+localResources:
+  collections:
+    - ../postman/collections/SafeStar Service API
+    - ../postman/collections/SafeStar Service Testing
+  environments:
+    - ../postman/environments/Local.environment.yaml
+    - ../postman/environments/Prod.environment.yaml
+    - ../postman/environments/Test.environment.yaml
+  specs:
+    - ../postman/specs/SafeStar_Spec.yaml
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/SafeStar Service API: 57437624-f0fed026-ac55-47b8-8b1d-4aa28580956c
+    ../postman/collections/SafeStar Service Testing: 57437624-48130757-cb8f-4aac-a68a-e874c6d6a3b0
+  environments:
+    ../postman/environments/Local.environment.yaml: 57437624-d0e5950b-f554-4d3b-a98d-de6237bcc62a
+    ../postman/environments/Prod.environment.yaml: 57437624-2bd6d780-655d-47af-9963-3ff6d3aaf6e9
+    ../postman/environments/Test.environment.yaml: 57437624-d2117f05-d16e-4eef-abfa-032f380a28bb
+  specs:
+    ../postman/specs/SafeStar_Spec.yaml: 45128535-e6e0-4605-a1ed-7bf834e15bf2
